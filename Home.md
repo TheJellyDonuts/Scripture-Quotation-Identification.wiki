@@ -16,7 +16,10 @@ Theoretically, a brute-force tool could be used to forcibly search through every
 The most obvious solution for this problem is a form of neural networks and machine learning, in order to detect matches syntactically and based on context. However, given the timeframe of the project (four work days) and the lack of easily-accessible training data, upon Mr. Bunning's suggestions, a probabilistic analysis path was taken.
 
 <ins>**Program Flow**</ins>
-
->> TODO Add image from repo not upload
 ![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/images/Program_Flow.png)
 
+#### <ins>**Program Components**</ins>
+**Preprocessor**
+**Source Text Parser**
+**Probabilistic Data Synthesis**
+**Probabilistic Data Analysis**
