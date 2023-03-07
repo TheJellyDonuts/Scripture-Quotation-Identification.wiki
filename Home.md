@@ -19,6 +19,10 @@ The most obvious solution for this problem is a form of neural networks and mach
 ![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/images/Program_Flow.png)
 
 #### <ins>**Program Components**</ins>
+| Title | Description |
+| ----------- | ----------- |
+| Preprocessor | PreProc Desc |
+| Source Text Parser | STP Desc|
 **Preprocessor**
 **Source Text Parser**
 **Probabilistic Data Synthesis**
