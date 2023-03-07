@@ -9,7 +9,13 @@ This project was undertaken for the 2023 [LightSys Code-a-thon](https://www.ligh
 This project was originally designed for Greek documents, but it should be language-agnostic for any Unicode documents if the preprocessor is run with an equivalent New Testament CSV in the correct format.
 
 **Background:**
-Many documents of the writings of early church fathers exist. However, currently, the only method of finding scriptural citations in these documents is with a Greek expert digging through the document line-by-line. This is incredibly time-consuming, which creates the demand for an automated tool to perform this task. Theoretically, a brute-force tool could be used to forcibly search through every verse in the New Testament, 
+Many documents of the writings of early church fathers exist. However, currently, the only method of finding scriptural citations in these documents is with a Greek expert digging through the document line-by-line. This is incredibly time-consuming, which creates the demand for an automated tool to perform this task. 
+Theoretically, a brute-force tool could be used to forcibly search through every verse in the New Testament; locating every exact quotation in a given document. However, because there were no standardized translations of the Bible and the citations were often performed from memory, many flaws are introduced. Examples include spelling errors, changing of word order, citations of fragments of verses, and combinations thereof. Therefore, a more granular approach must be taken.
+
+**Angle of Attack:**
+The most obvious solution for this problem is a form of neural networks and machine learning, in order to detect matches syntactically and based on context. However, given the timeframe of the project (four work days) and the lack of easily-accessible training data, upon Mr. Bunning's suggestions, a probabilistic analysis path was taken.
+
+**Program Flow**
 
 >> TODO Add image from repo not upload
 ![SQI_1](https://user-images.githubusercontent.com/67336179/223573164-20fdaac0-9044-4555-9c13-ff5ef79af128.png)
