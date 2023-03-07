@@ -19,11 +19,9 @@ The most obvious solution for this problem is a form of neural networks and mach
 ![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/images/Program_Flow.png)
 
 #### <ins>**Program Components**</ins>
-| Title | Description |
+| Component | Description |
 | ----------- | ----------- |
-| Preprocessor | PreProc Desc |
-| Source Text Parser | STP Desc|
-**Preprocessor**
-**Source Text Parser**
-**Probabilistic Data Synthesis**
-**Probabilistic Data Analysis**
+| [Preprocessor](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Preprocessor) | PreProc Desc |
+| [Source Text Parser](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Source-Text-Parser) | STP Desc |
+| [Probabilistic Data Synthesis](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Probabilistic-Data-Analysis) | PDS desc |
+| (Probabilistic Data Analysis](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Probabilistic-Data-Synthesis) | PDA desc |
