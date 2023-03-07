@@ -18,5 +18,5 @@ The most obvious solution for this problem is a form of neural networks and mach
 <ins>**Program Flow**</ins>
 
 >> TODO Add image from repo not upload
-![SQI_1](https://user-images.githubusercontent.com/67336179/223573164-20fdaac0-9044-4555-9c13-ff5ef79af128.png)
+![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/images/Program_Flow.png)
 
