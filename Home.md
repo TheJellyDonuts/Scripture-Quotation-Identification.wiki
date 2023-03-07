@@ -24,4 +24,4 @@ The most obvious solution for this problem is a form of neural networks and mach
 | [Preprocessor](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Preprocessor) | PreProc Desc |
 | [Source Text Parser](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Source-Text-Parser) | STP Desc |
 | [Probabilistic Data Synthesis](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Probabilistic-Data-Analysis) | PDS desc |
-| (Probabilistic Data Analysis](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Probabilistic-Data-Synthesis) | PDA desc |
+| [Probabilistic Data Analysis](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Probabilistic-Data-Synthesis) | PDA desc |
