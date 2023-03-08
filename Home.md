@@ -15,9 +15,6 @@ Theoretically, a brute-force tool could be used to forcibly search through every
 ### <ins>**Angle of Attack:**</ins>
 The most obvious solution for this problem is a form of neural networks and machine learning, in order to detect matches syntactically and based on context. However, given the timeframe of the project (four work days) and the lack of easily-accessible training data, upon Mr. Bunning's suggestions, a probabilistic analysis path was taken.
 
-### <ins>**Program Flow**</ins>
-![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/images/Program_Flow.png)
-
 ### <ins>**Program Components**</ins>
 | Component | Description |
 | ----------- | ----------- |
@@ -25,6 +22,10 @@ The most obvious solution for this problem is a form of neural networks and mach
 | [Source Text Parser](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Source-Text-Parser) | STP Desc |
 | [Probabilistic Data Synthesis](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Probabilistic-Data-Analysis) | PDS desc |
 | [Probabilistic Data Analysis](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Probabilistic-Data-Synthesis) | PDA desc |
+
+
+### <ins>**Program Flow**</ins>
+![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/images/Program_Flow.png)
 
 ### <ins>**Stack Flow**</ins>
 ![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/images/stack_flow.png)
