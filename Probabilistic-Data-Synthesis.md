@@ -13,6 +13,6 @@ The output, `prob_data_raw.json`, is formatted as follows:
 ], ...
 ```
 The line number correlates to the line number of the given clause. The structure following the line number is a dictionary containing every unique verse that any word in the clause was found in. 
-The data synthesis itself involves iterating through every word in a given clause, accessing the respective word in the Word List if it exists, and combining all of the verse lists from the word objects. The process is demonstrated by the flowchart below:
+The data synthesis itself involves iterating through every word in a given clause, accessing the respective word in the Word List if it exists, and combining all of the verse lists from the word objects. This process is demonstrated by the flowchart below:
 
 ![Data Synthesis Flowchart](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/images/prob_data_synthesis.png)
