@@ -4,9 +4,7 @@ This project was undertaken for the 2023 [LightSys Code-a-thon](https://www.ligh
 ***
 
 ### Project goal:
-> *Given a church father's writings, automate the identification of locations of possible New Testament scripture citations, allusions, or paraphrases.*
-
-This project was originally designed for Greek documents, but it should be language-agnostic for any Unicode documents if the preprocessor is run with an equivalent New Testament CSV in the correct format.
+> ***Given a church father's writings[^1], automate the identification of locations of possible New Testament scripture citations, allusions, or paraphrases.**
 
 ### <ins>**Background:**</ins>
 Many documents of the writings of early church fathers exist. However, currently, the only method of finding scriptural citations in these documents is with a Greek expert digging through the document line-by-line. This is incredibly time-consuming, which creates the demand for an automated tool to perform this task. 
@@ -29,3 +27,5 @@ The most obvious solution for this problem is a form of neural networks and mach
 
 ### <ins>**Stack Flow**</ins>
 ![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/images/stack_flow.png)
+
+[^1] *This project was originally designed for Greek documents, but it should be language-agnostic for any Unicode documents if the preprocessor is run with an equivalent New Testament CSV in the correct format.*
