@@ -22,5 +22,7 @@ Multiple methods of analysis are available:
     - **Find verses with more occurrences than the `average + standard deviation`**. Instead of just grabbing only one verse that has the most occurrences, `average_analysis` takes all of the occurrences into account. In pseudocode, `average_analysis` performs as follows:
 ```
 for verse in clause:
-    min = 
-    if occurrences of verse
+    min = (average + standard deviation) rounded up
+    if occurrences of verse > min
+        add to output
+```
