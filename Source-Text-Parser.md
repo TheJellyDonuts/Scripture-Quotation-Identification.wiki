@@ -13,20 +13,16 @@ Otherwise, the text can be passed in formatted.
 Each line should then begin with a string containing no whitespace which will signify the position within the document followed by one or many Greek words ending with one of the punctuating characters.
 This line can contain multiple punctuating characters within, but must end with a punctuating character.
 
-## process
+## Process
 The parser works through each clause individually.
 All definite articles as well as the Greek equivalent of "and" are removed from the Greek text to eliminate the most common word matches
 The removed words are:
--   ο 
--   του 
--   το 
--   τον 
--   την 
--   η 
--   τω 
--   τησ 
--   των 
--   οι 
+| ο | του |
+| :--------: | :-------: | :-------: |
+| το | τον | την |
+| την | η | τω |
+| τησ | των | οι |
+
 -   τη 
 -   τα 
 -   τουσ 
