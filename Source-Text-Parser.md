@@ -17,8 +17,8 @@ This line can contain multiple punctuating characters within, but must end with 
 The parser works through each clause individually.
 All definite articles as well as the Greek equivalent of "and" are removed from the Greek text to eliminate the most common word matches
 The removed words are:
-| ο | του | τη | **τασ** | **ταισ** | **αι** |
-| :--------: | :-------: | :-------: |
+| ο | του | τη | τασ | ταισ | αι |
+| :--------: | :-------: | :-------: | :--------: | :-------: | :-------: |
 | **το** | **τον** | **την** | **την** | **η** | **τω** |
 | **τησ** | **των** | **οι** | **τα** | **τουσ** | **τοισ** |
 | **και** |
