@@ -23,7 +23,7 @@ The following parameters manage output:
 -   **min_thresh** is the match_threshold value for each generated graph.
 
 #### sample plots
-![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/media/bar1.png)
+![Bar graph example](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/media/Bar1.PNG)
 
 ### gen_stacked_bar
 This function is used to determine which verses seem to be more commonly referenced within the text using the data from "prob_analysis_raw.json".
