@@ -22,6 +22,9 @@ The following parameters manage output:
 -   **num_bars** is the num_bars parameter for each generated graph.
 -   **min_thresh** is the match_threshold value for each generated graph.
 
+#### sample plots
+![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/media/bar1.png)
+
 ### gen_stacked_bar
 This function is used to determine which verses seem to be more commonly referenced within the text using the data from "prob_analysis_raw.json".
 It will output a stacked bar graph where the x axis displays the most potentially referenced verses and the y axis contains the number of clauses which potentially reference the verse.
