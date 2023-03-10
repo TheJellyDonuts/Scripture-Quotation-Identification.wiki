@@ -14,6 +14,8 @@ Theoretically, a brute-force tool could be used to forcibly search through every
 ### <ins>**Angle of Attack:**</ins>
 The most obvious solution for this problem is a form of neural networks and machine learning, in order to detect matches syntactically and based on context. However, given the timeframe of the project (four work days) and the lack of easily-accessible training data, upon Mr. Bunning's suggestions, a probabilistic analysis path was taken.
 
+---
+
 ### <ins>**Program Components**</ins>
 | Component | Description |
 | ----------- | ----------- |
@@ -22,9 +24,12 @@ The most obvious solution for this problem is a form of neural networks and mach
 | [Probabilistic Data Synthesis](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Probabilistic-Data-Synthesis) | Synthesize the data created in the Preprocessor and Source Text Parser, creating a data collection used as the input for Probabilistic Data Analysis |
 | [Probabilistic Data Analysis](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Probabilistic-Data-Analysis) | Use the synthesized data created by the rest of the program to analyze trends |
 
+---
 
 ### <ins>**Program Flow**</ins>
 ![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/media/Program_Flow.png)
+
+---
 
 ### <ins>**Stack Flow**</ins>
 ![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/media/stack_flow.png)
