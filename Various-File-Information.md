@@ -11,6 +11,9 @@ To see what the online CNTR tool does, perform the following steps:
 ---
 
 ## GWORD (Greek Word) CLASS
+The purpose of `gword.py` is to simplify and encapsulate Greek word strings and their verse lists. `gwords` have 2 attributes:
+1. `word`: the Greek word which this object is centered around
+2. `verse_occurrences`: a dict with keys as verses, and values being a list `[verse, count]`
 
 ---
 
