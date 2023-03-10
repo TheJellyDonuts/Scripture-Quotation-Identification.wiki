@@ -30,6 +30,7 @@ To analyze multiple files containing Greek text:
 Most of the processing for this application is done through other files and functions. It is important that `cli.py` does as little processing as possible, and instead organizes all the other processing functions into one coherent "main" program of sorts.
 
 ## <ins>WUI (Web User Interface)</ins>
+> *Work in progress. Needs further server development.*
 ### Purpose
 ### Progress
 ### Usage
