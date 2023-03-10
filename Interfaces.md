@@ -15,7 +15,13 @@ Provide a CLI for the Scripture Quotation Identification application which takes
 The CLI can take in raw Greek text, a text file containing Greek text, or multiple text files containing Greek text. It directs the outputted verse analysis to either stdout (display text on the terminal) or to a specified output text file.
 ### Usage
 To analyze a string of raw Greek text:
-1. Navigate to the 
+    `python <filepath>/cli.py -t "<Greek text>"`
+To analyze a file containing Greek text:
+    `python <filepath>/cli.py -f <filepath>`
+To analyze multiple files containing Greek text:
+    `python <filepath>/cli.py -b <filepath> <filepath> ...`
+### Dev Notes
+
 
 ## WUI (Web User Interface)
 ### 
