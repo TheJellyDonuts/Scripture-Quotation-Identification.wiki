@@ -25,4 +25,4 @@ The removed words are:
 
 
 ## Output
-The output of the source parser is a list of gClause objects which will then be used in the probabilistic analysis phase.
+The output of the source parser is a list of `gclause` objects which will then be used in the probabilistic analysis phase.
