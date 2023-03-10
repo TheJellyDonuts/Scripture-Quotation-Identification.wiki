@@ -1,6 +1,6 @@
 # PROBABILISTIC ANALYSIS
 Analyze the data created by the probabilistic data synthesis (prob_data). 
-The input to this program (and the output of `prob_data.py`), `prob_data_raw.json`, is a list of data structures formatted as follows:
+The input to this program (and the output of `prob_data.py`), `prob_analysis_raw.pkl`, is a list of data structures formatted as follows:
 ```
 [
     line_number,
