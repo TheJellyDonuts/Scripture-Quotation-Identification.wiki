@@ -15,16 +15,16 @@ To see what the online CNTR tool does, perform the following steps:
 ---
 
 ## GCLAUSE (Greek Clause) CLASS
-The purpose of `gclause.py` is to standardize the containment of clauses and their associated values. gclauses have 4 attributes:
+The purpose of `gclause.py` is to standardize the containment of clauses and their associated values. `gclauses` have 4 attributes:
 1. `clause`: The actual string clause itself, with prefix and trailing punctuation
 2. `identifier`: the prefix or line number that precedes the clause itself
-3. `words`: a list of Greek word (not gword) strings that the clause contains
+3. `words`: a list of Greek word (not `gword`) **strings** that the clause contains
 4. `delimiter`: the postfix punctuation of the clause
 
 ---
 
 ## GRESULT (Greek Result) CLASS
-The purpose of `gresult.py` is to package the full clause and the verse result statistics. gresults have 3 attributes:
+The purpose of `gresult.py` is to package the full clause and the verse result statistics. `gresults` have 3 attributes:
 1. `clause`: The actual string clause itself, with prefix and trailing punctuation
 2. `identifier`: the prefix or line number that precedes the clause itself
 3. `verses`: a dict with keys as verses, and values as a list of the format `[verse, occurrences]`
