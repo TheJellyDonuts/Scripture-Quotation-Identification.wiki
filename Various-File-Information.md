@@ -8,8 +8,11 @@ To see what the online CNTR tool does, perform the following steps:
 3. Click **Unicode** under the **Format** category. The resulting text is now free of diacritical marks
 4. Click **Download** to save the text
 
+---
+
 ## GWORD (Greek Word) CLASS
 
+---
 
 ## GCLAUSE (Greek Clause) CLASS
 The purpose of `gclause.py` is to standardize the containment of clauses and their associated values. gclauses have 4 attributes:
@@ -17,6 +20,8 @@ The purpose of `gclause.py` is to standardize the containment of clauses and the
 2. `identifier`: the prefix or line number that precedes the clause itself
 3. `words`: a list of Greek word (not gword) strings that the clause contains
 4. `delimiter`: the postfix punctuation of the clause
+
+---
 
 ## GRESULT (Greek Result) CLASS
 The purpose of `gresult.py` is to package the full clause and the verse result statistics. gresults have 3 attributes:
