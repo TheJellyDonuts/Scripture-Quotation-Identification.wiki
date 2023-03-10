@@ -22,15 +22,10 @@ The removed words are:
 | το | τον | την |
 | την | η | τω |
 | τησ | των | οι |
+| τα | τουσ | τοισ |
+| τασ | ταισ | αι |
+| και |
 
--   
--   τα 
--   τουσ 
--   τοισ 
--   τασ 
--   ταισ 
--   αι 
--   και
 
 ## Output
 The output of the source parser is a list of gClause objects which will then be used in the probabilistic analysis phase.
