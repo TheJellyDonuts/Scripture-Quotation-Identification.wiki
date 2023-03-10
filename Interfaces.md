@@ -10,7 +10,12 @@ The current version of the GUI makes use of the [PySimpleGui](https://www.pysimp
 
 ## CLI (Command Line Interface)
 ### Purpose
-Provide a CLI for the 
+Provide a CLI for the Scripture Quotation Identification application which takes in Greek text or a text file containing Greek text and returns a list of potential verse references for each Greek clause. Future iterations will provide more options to allow the user to customize their analysis and increase/decrease the confidence level of the predicted verse references.
+### Progress
+The CLI can take in raw Greek text, a text file containing Greek text, or multiple text files containing Greek text. It directs the outputted verse analysis to either stdout (display text on the terminal) or to a specified output text file.
+### Usage
+To analyze a string of raw Greek text:
+1. Navigate to the 
 
 ## WUI (Web User Interface)
 ### 
