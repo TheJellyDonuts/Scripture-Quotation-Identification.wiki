@@ -1,6 +1,6 @@
 # PROBABILISTIC DATA SYNTHESIS
 Synthesize the Word List and Clause List together and format the data for [Probabilistic Data Analysis](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Probabilistic-Data-Analysis) (`prob_analysis.py`). 
-The output, `prob_data_raw.json`, is formatted as follows:
+The output, `prob_analysis_raw.pkl`, is formatted as follows:
 ```
 [
     line_number,
