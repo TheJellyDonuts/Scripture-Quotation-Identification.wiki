@@ -24,9 +24,9 @@ The most obvious solution for this problem is a form of neural networks and mach
 
 
 ### <ins>**Program Flow**</ins>
-![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/images/Program_Flow.png)
+![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/media/Program_Flow.png)
 
 ### <ins>**Stack Flow**</ins>
-![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/images/stack_flow.png)
+![Program Flow Image](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/blob/main/media/stack_flow.png)
 
 <a name="GreekNote">1</a>: *This project was originally designed for Greek documents, but it should be language-agnostic for any Unicode documents if the preprocessor is run with an equivalent New Testament CSV in the correct format.*
