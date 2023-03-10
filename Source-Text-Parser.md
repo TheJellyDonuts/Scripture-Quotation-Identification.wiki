@@ -1,7 +1,7 @@
 # SOURCE TEXT PARSER
 
 ## Purpose:
-The source text parser (found in source_parser.py) exists to take koine Greek unicode text and convert it into gClause (Greek clause) objects
+The source text parser (found in source_parser.py) exists to take koine Greek unicode text and convert it into [`gclause`](https://github.com/TheJellyDonuts/Scripture-Quotation-Identification/wiki/Various-File-Information#gclause-greek-clause-class) (Greek clause) objects
 A clause is defined as a series of Greek words ending with one of the following three characters: '.', ';', '·'.
 The parser is activated by calling the parse_greek function passing in a file path to a text file as the only parameter.
 
