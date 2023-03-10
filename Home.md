@@ -4,11 +4,12 @@ This project was undertaken for the 2023 [LightSys Code-a-thon](https://www.ligh
 ***
 
 ### Project goal:
-> ***Given a church father's writings, automate the identification of locations of possible New Testament scripture citations, allusions, or paraphrases.**
+> ***Given a church father's writings, automate the identification of locations of possible New Testament scripture citations, allusions, or paraphrases.***
 
 ### <ins>**Background:**</ins>
 Many documents of the writings of early church fathers exist. However, currently, the only method of finding scriptural citations in these documents is with a Greek<sup>[1](#GreekNote)</sup> expert digging through the document line-by-line. This is incredibly time-consuming, which creates the demand for an automated tool to perform this task. 
-Theoretically, a brute-force tool could be used to forcibly search through every verse in the New Testament; locating every exact quotation in a given document. However, because there were no standardized translations of the Bible and the citations were often performed from memory, many flaws are introduced. Examples include spelling errors, changing of word order, citations of fragments of verses, and combinations thereof. Therefore, a more granular approach must be taken.
+
+Theoretically, a brute-force tool could be used to forcibly search through every verse in the New Testament; locating every exact quotation in a given document. However, because there were no standardized translations of the Bible at the time of the writings, and the citations were often performed from memory, many flaws were introduced. Examples include spelling errors, changes in word order, citations of fragments of verses, allusions, and combinations thereof. Therefore, a more granular approach must be taken.
 
 ### <ins>**Angle of Attack:**</ins>
 The most obvious solution for this problem is a form of neural networks and machine learning, in order to detect matches syntactically and based on context. However, given the timeframe of the project (four work days) and the lack of easily-accessible training data, upon Mr. Bunning's suggestions, a probabilistic analysis path was taken.
